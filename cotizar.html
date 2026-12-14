@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cotizar mis servicios · MrCreditMind</title>
+  <meta name="description" content="Crea tu cuenta en Smart Credit, sube tu reporte y te enviamos tu cotización.">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=52">
+</head>
+<body class="pag-cotizar">
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="index.html"><img src="assets/mrcreditmind-logo-horizontal-blanco.svg" alt="MrCreditMind"></a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="section cotizar__intro">
+      <div class="split">
+        <div class="split__text">
+          <h1 class="title title--hero reveal">Cotizar<br>mis servicios</h1>
+          <p class="body reveal">Para cotizar tu servicio, primero debes subir tu reporte de crédito.</p>
+        </div>
+        <div class="video-tab reveal">
+          <button class="video" data-src="videos/animada-04-analisis.mp4" data-video="Análisis de crédito" style="--foto: 1">
+            <img src="assets/fotos/portada-animada-04.webp" alt="Video: análisis de crédito">
+            <span class="video__play"></span>
+          </button>
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li class="step reveal" id="paso-1">
+          <span class="step__dot">1</span>
+          <h3>Crea tu cuenta en Smart Credit</h3>
+          <p>US$1 de prueba por 7 días.</p>
+          <p class="step__aviso">Hacer este proceso no afecta tu puntaje de crédito.</p>
+          <div class="step__acciones">
+            <a class="btn btn--sun step__btn" href="https://join.smartcredit.com/getstarted-mrcreditmind/" target="_blank" rel="noopener">Ir a Smart Credit <i class="ico ico--r"></i></a>
+            <button class="link" type="button" id="verPasoAPaso" aria-expanded="false" aria-controls="pasoAPaso">Ver el paso a paso <i class="ico ico--r"></i></button>
+          </div>
+          <div class="paso-a-paso" id="pasoAPaso" hidden>
+            <video src="videos/12-smart-credit.mp4" controls playsinline preload="none"></video>
+          </div>
+        </li>
+        <li class="step reveal" id="subir-reporte">
+          <span class="step__dot">2</span>
+          <h3>Sube aquí tu reporte de crédito</h3>
+          <p>Para cotizar tu servicio, primero debes subir tu reporte de crédito.</p>
+          <label class="drop" id="drop">
+            <input type="file" accept="application/pdf" hidden>
+            <i class="ico ico--u"></i>
+            <span class="drop__text">Arrastra tu reporte o elígelo · PDF</span>
+          </label>
+        </li>
+        <li class="step reveal">
+          <span class="step__dot">3</span>
+          <h3>Te enviamos tu cotización</h3>
+          <p>El precio y los pasos a seguir según tu caso.</p>
+          <div class="step__acciones step__nota">
+            <span>¿Quieres entender el porqué de tu cotización?</span>
+            <a class="link-sutil" href="#" data-pendiente="Enlace para agendar la llamada">Agendar una llamada con un asesor</a>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <div class="cursor" id="cursor" aria-hidden="true"><i class="ico ico--play"></i> Reproducir</div>
+
+  <button class="ask-fab is-on" id="askFab" data-pregunta aria-expanded="false" aria-controls="ask">
+    <i class="ico ico--chat"></i><span>Tengo una pregunta</span>
+  </button>
+  <section class="ask" id="ask" aria-label="Haz una pregunta" hidden>
+    <button class="ask__close" aria-label="Cerrar">×</button>
+    <form class="ask__form" id="askForm">
+      <p class="ask__title">¿Qué pregunta tienes?</p>
+      <p class="ask__sub">Escríbela aquí y una persona del equipo te responde.</p>
+      <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+      <label>WhatsApp o correo<input name="contacto" autocomplete="email" required></label>
+      <label>Tu pregunta<textarea name="pregunta" rows="4" required></textarea></label>
+      <button class="btn btn--sun" type="submit">Enviar pregunta <i class="ico ico--r"></i></button>
+    </form>
+    <div class="ask__ok" hidden>
+      <span class="ask__check"></span>
+      <p class="ask__title">Gracias, la recibimos.</p>
+      <p class="ask__sub">Una persona del equipo te responde pronto.</p>
+    </div>
+  </section>
+
+  <script src="cotizar.js?v=4"></script>
+</body>
+</html>

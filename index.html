@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orientación animada · MrCreditMind</title>
+  <meta name="description" content="¿Qué podemos hacer por ti y por tu crédito? Orientación de MrCreditMind.">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=52">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- 00 Menú (fijo) -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#inicio"><img src="assets/mrcreditmind-logo-horizontal-blanco.svg" alt="MrCreditMind"></a>
+      <nav class="nav__links" aria-label="Secciones">
+        <a href="#quienes-somos">Quiénes somos</a>
+        <a href="#el-camino">El proceso</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#siguiente-paso">Siguiente paso</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <div class="nav__btns">
+        <button class="btn btn--dark nav__cta nav__cta--pregunta" data-pregunta>Haz una pregunta <i class="ico ico--chat"></i></button>
+        <a class="btn btn--sun nav__cta nav__cta--cotizar" href="#subir-reporte" data-cotizar>Cotizar mi servicio <i class="ico ico--r"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- 01 Hero · VIDEO 1 Bienvenida -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" style="background-image:url(assets/fondo_hero.png)"></div>
+      <div class="hero__content">
+        <p class="eyebrow reveal">Orientación animada · MrCreditMind</p>
+        <h1 class="title title--hero reveal">¿Qué podemos hacer<br>por ti y por tu crédito?</h1>
+        <p class="hero__sub reveal">Esta orientación te ayuda a saberlo: en qué etapa está tu crédito, qué necesitas y si podemos ayudarte. Y si todavía no es para ti, también te lo vamos a decir.</p>
+        <div class="hero__btns reveal">
+          <span class="glow" aria-hidden="true"></span>
+          <a class="btn btn--dark" href="#quienes-somos">Empezar la orientación <i class="ico ico--d"></i></a>
+          <button class="btn btn--ghost" data-video="VIDEO 1 · Bienvenida" data-src="videos/animada-01-bienvenida.mp4">Ver la bienvenida <i class="ico ico--play"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- fondo de billete detrás de la primera parte -->
+    <div class="zona-billete">
+    <div class="riel" id="riel" aria-hidden="true">
+      <span class="riel__track"><span class="riel__fill"></span></span>
+      <span class="riel__card" data-ancla="quienes"><img src="assets/fotos/tarjeta-amex-platinum.webp" alt=""></span>
+      <span class="riel__card" data-ancla="camino"><img src="assets/fotos/tarjeta-amex-gold.webp" alt=""></span>
+    </div>
+    <!-- 02 Quiénes somos · VIDEO 2 -->
+    <section class="section split" id="quienes-somos">
+      <div class="split__text">
+        <p class="label reveal">Quiénes somos</p>
+        <h2 class="title reveal">¿Tu negocio depende de tu crédito personal?</h2>
+        <p class="body reveal">Quizás hoy haces crecer tu negocio con tu efectivo, tus ahorros y tus tarjetas personales. Somos una agencia de consultoría crediticia: te ayudamos a acceder a productos financieros comerciales para que tu negocio deje de depender de tu crédito personal.</p>
+        <ul class="chips reveal">
+          <li>Análisis</li><li>Consultoría</li><li>Acompañamiento</li>
+        </ul>
+      </div>
+      <div class="video-tab reveal">
+        <!-- <span class="video-tab__pill">¿Quiénes somos?</span> (quitada 3-nov) -->
+        <button class="video" data-video="VIDEO 2 · Quiénes somos" data-src="videos/animada-02-quienes-somos.mp4" style="--foto: 1">
+          <img src="assets/fotos/portada-animada-02.webp" alt="El equipo de MrCreditMind · Video: Conóceme">
+          <span class="video__play"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 03 El camino · VIDEO 3 -->
+    <section class="section" id="el-camino">
+      <div class="split">
+        <div class="split__text">
+          <p class="label reveal">El proceso</p>
+          <h2 class="title reveal">¿En qué etapa está tu crédito?</h2>
+          <p class="body reveal">Cada persona empieza en un punto distinto. Con el análisis vemos en cuál estás tú y desde ahí seguimos el camino, sin saltarnos pasos.</p>
+        </div>
+        <div class="video-tab reveal">
+          <!-- <span class="video-tab__pill">El proceso</span> (quitada 3-nov) -->
+          <button class="video" data-video="VIDEO 3 · El proceso" data-src="videos/animada-03-el-proceso.mp4" style="--foto: 1">
+            <img src="assets/fotos/portada-animada-03.webp" alt="Josué explicando el proceso">
+            <span class="video__play"></span>
+          </button>
+        </div>
+      </div>
+      <ol class="map" id="mapa" aria-label="Las cinco etapas">
+        <span class="map__track" aria-hidden="true"><span class="map__fill"></span></span>
+        <li class="map__step"><span class="map__dot">1</span><strong>Análisis</strong><span>Vemos tu punto de partida</span></li>
+        <li class="map__step"><span class="map__dot">2</span><strong>Reparación</strong><span>Solo si hay marcas negativas</span></li>
+        <li class="map__step"><span class="map__dot">3</span><strong>Optimización</strong><span>Tu perfil, listo para los bancos</span></li>
+        <li class="map__step"><span class="map__dot">4</span><strong>Estructura</strong><span>Tu empresa, bien armada</span></li>
+        <li class="map__step"><span class="map__dot">5</span><strong>Capital</strong><span>Líneas al 0 % para crecer</span></li>
+      </ol>
+    </section>
+
+    </div>
+
+    <!-- 04 Servicios · VIDEOS 4–7 -->
+    <section class="section" id="servicios">
+      <p class="label reveal">Servicios</p>
+      <h2 class="title reveal">¿Qué necesitas tú?</h2>
+      <!-- dos columnas con notificaciones entre las tarjetas (maqueta de Genesis, 29-oct) -->
+      <div class="cards cards--notis">
+        <div class="cards__col">
+          <article class="card card--clave reveal">
+            <button class="video video--inset" data-video="VIDEO 4 · Análisis" data-src="videos/animada-04-analisis.mp4">
+              <img src="assets/fotos/portada-animada-04.webp" alt=""><span class="video__play"></span>
+            </button>
+            <div class="card__body">
+              <p class="label">Paso 1 <span class="clave">El paso más importante</span></p>
+              <h3>Análisis de crédito</h3>
+              <p><b>Es para ti si no sabes cómo te ve el banco.</b> Revisamos los tres burós con Smart Credit, sin afectar tu crédito.</p>
+            </div>
+          </article>
+          <div class="noti reveal">
+              <span class="noti__accion">Ver</span>
+              <div class="noti__card">
+                <span class="noti__ico noti__ico--banco"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 7.5V9h18V7.5L12 3Zm-7 7.5v6h2v-6H5Zm4 0v6h2v-6H9Zm4 0v6h2v-6h-2Zm4 0v6h2v-6h-2ZM3 18v2h18v-2H3Z"/></svg></span>
+                <span class="noti__txt"><strong>Banco</strong><span>¡Felicidades! Fuiste aprobado por $100,000 en tu tarjeta de crédito.</span></span>
+                <time class="noti__hora">ahora</time>
+              </div>
+            </div>
+          <article class="card reveal">
+            <button class="video video--inset" data-video="VIDEO 6 · Company Formation" data-src="videos/06-company-formation.mp4">
+              <img src="assets/fotos/portada-06-company-formation-v2.webp" alt=""><span class="video__play"></span>
+            </button>
+            <div class="card__body">
+              <p class="label">Paso 4</p>
+              <h3>Company Formation</h3>
+              <p><b>Es para ti si todavía operas como DBA o quieres otra empresa para acceder a más capital.</b></p>
+            </div>
+          </article>
+          <div class="noti reveal">
+              <span class="noti__accion">Abrir</span>
+              <div class="noti__card">
+                <span class="noti__ico noti__ico--smart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a9 9 0 0 0-9 9c0 1.3.3 2.6.8 3.7l1.8-.9A7 7 0 0 1 5 14a7 7 0 0 1 14 0c0 1-.2 1.9-.6 2.8l1.8.9c.5-1.1.8-2.4.8-3.7a9 9 0 0 0-9-9Zm4.2 4.4-5.6 3.4a1.8 1.8 0 1 0 2.4 2.4l3.2-5.8Z"/></svg></span>
+                <span class="noti__txt"><strong>Smart Credit</strong><span>Tu puntaje de crédito ha aumentado 70 puntos.</span></span>
+                <time class="noti__hora">ayer</time>
+              </div>
+            </div>
+        </div>
+        <div class="cards__col">
+          <div class="noti reveal">
+              <span class="noti__accion">Abrir</span>
+              <div class="noti__card">
+                <span class="noti__ico noti__ico--smart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a9 9 0 0 0-9 9c0 1.3.3 2.6.8 3.7l1.8-.9A7 7 0 0 1 5 14a7 7 0 0 1 14 0c0 1-.2 1.9-.6 2.8l1.8.9c.5-1.1.8-2.4.8-3.7a9 9 0 0 0-9-9Zm4.2 4.4-5.6 3.4a1.8 1.8 0 1 0 2.4 2.4l3.2-5.8Z"/></svg></span>
+                <span class="noti__txt"><strong>Smart Credit</strong><span>Actualización de puntaje: tu score ahora es 720.</span></span>
+                <time class="noti__hora">hace 2 min</time>
+              </div>
+            </div>
+          <article class="card reveal">
+            <button class="video video--inset" data-video="VIDEO 5 · Reparación y optimización" data-src="videos/05-reparacion-optimizacion.mp4">
+              <img src="assets/fotos/portada-05-reparacion-v2.webp" alt=""><span class="video__play"></span>
+            </button>
+            <div class="card__body">
+              <p class="label">Pasos 2 y 3</p>
+              <h3>Reparación y optimización</h3>
+              <p><b>Es para ti si tienes marcas negativas, o si tu score es bueno pero no te aprueban montos altos.</b></p>
+            </div>
+          </article>
+          <div class="noti reveal">
+              <span class="noti__accion">Ver</span>
+              <div class="noti__card">
+                <span class="noti__ico noti__ico--banco"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 7.5V9h18V7.5L12 3Zm-7 7.5v6h2v-6H5Zm4 0v6h2v-6H9Zm4 0v6h2v-6h-2Zm4 0v6h2v-6h-2ZM3 18v2h18v-2H3Z"/></svg></span>
+                <span class="noti__txt"><strong>Banco</strong><span>¡Felicidades! Hemos aumentado tu línea de crédito.</span></span>
+                <time class="noti__hora">hace 1 h</time>
+              </div>
+            </div>
+          <article class="card reveal">
+            <button class="video video--inset" data-video="VIDEO 7 · Funding Program" data-src="videos/07-funding-program.mp4">
+              <img src="assets/fotos/portada-07-funding-program-v2.webp" alt=""><span class="video__play"></span>
+            </button>
+            <div class="card__body">
+              <p class="label">Paso 5</p>
+              <h3>Funding Program</h3>
+              <p><b>Es para ti si tu negocio ya está estructurado y quieres capital sin tocar tu crédito personal.</b> Te recomendamos solo lo que tenga sentido para tu caso.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 ¿Prefieres hacerlo solo? · VIDEO 8 -->
+    <section class="section split split--rev">
+      <div class="video-tab reveal">
+        <!-- <span class="video-tab__pill">Acompañamiento</span> (quitada 3-nov) -->
+        <button class="video" data-video="VIDEO 8 · Prefieres hacerlo solo" data-src="videos/08-hacerlo-solo.mp4" style="--foto: 1">
+          <img src="assets/fotos/portada-08-hacerlo-solo-v2.webp" alt="Josué explicando el acompañamiento">
+          <span class="video__play"></span>
+        </button>
+      </div>
+      <div class="split__text">
+        <p class="label reveal">Acompañamiento</p>
+        <h2 class="title reveal">¿Prefieres hacerlo solo?</h2>
+        <p class="body reveal">Puedes: cualquiera puede ir al banco. Lo que aportamos es el orden y el momento de cada solicitud, para cuidar tu perfil. Como con el mecánico: no es que no puedas, es que tu tiempo rinde más en tu negocio.</p>
+        <div class="price-glass reveal">
+          <p class="price-glass__main">El precio depende de tu caso</p>
+          <p class="price-glass__note">Te lo damos en la cotización, después de ver tu reporte.</p>
+          <img class="price-glass__q price-glass__q--abre" src="assets/fotos/signo-abre.webp" alt="" aria-hidden="true">
+          <img class="price-glass__q price-glass__q--cierra" src="assets/fotos/signo-cierra.webp" alt="" aria-hidden="true">
+          <a class="price-glass__btn" href="#siguiente-paso">Solicitar cotización</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 Tu siguiente paso · VIDEO 11 -->
+    <section class="section" id="siguiente-paso">
+      <div class="split">
+        <div class="split__text">
+          <p class="label reveal">Tu siguiente paso</p>
+          <h2 class="title reveal">¿Cuál es tu siguiente paso?</h2>
+        </div>
+        <div class="video-tab reveal">
+          <!-- <span class="video-tab__pill">Tu siguiente paso</span> (quitada 3-nov) -->
+          <button class="video" data-video="VIDEO 11 · Siguiente paso" data-src="videos/11-siguiente-paso.mp4" style="--foto: 1">
+            <img src="assets/fotos/portada-11-siguiente-paso-v2.webp" alt="Josué explicando el siguiente paso">
+            <span class="video__play"></span>
+          </button>
+        </div>
+      </div>
+      <ol class="steps" id="pasos">
+        <li class="step reveal" id="paso-1">
+          <span class="step__dot">1</span>
+          <h3>Crea tu cuenta en Smart Credit</h3>
+          <p>US$1 de prueba por 7 días.</p>
+          <p class="step__aviso">Hacer este proceso no afecta tu puntaje de crédito.</p>
+          <div class="step__acciones">
+            <a class="btn btn--sun step__btn" href="https://join.smartcredit.com/getstarted-mrcreditmind/" target="_blank" rel="noopener">Ir a Smart Credit <i class="ico ico--r"></i></a>
+            <button class="link" type="button" data-video="Smart Credit · paso a paso" data-src="videos/12-smart-credit.mp4">Ver el paso a paso <i class="ico ico--r"></i></button>
+          </div>
+        </li>
+        <li class="step reveal" id="subir-reporte">
+          <span class="step__dot">2</span>
+          <h3>Sube aquí tu reporte de crédito</h3>
+          <p>Para cotizar tu servicio, primero debes subir tu reporte de crédito.</p>
+          <label class="drop" id="drop">
+            <input type="file" accept="application/pdf" hidden>
+            <i class="ico ico--u"></i>
+            <span class="drop__text">Arrastra tu reporte o elígelo · PDF</span>
+          </label>
+        </li>
+        <li class="step reveal">
+          <span class="step__dot">3</span>
+          <h3>Te enviamos tu cotización</h3>
+          <p>El precio y los pasos a seguir según tu caso.</p>
+          <div class="step__acciones step__nota">
+            <span>¿Quieres entender el porqué de tu cotización?</span>
+            <a class="link-sutil" href="#" data-pendiente="Enlace para agendar la llamada">Agendar una llamada con un asesor</a>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 07 ¿Te quedó alguna duda? -->
+    <section class="section section--tight">
+      <div class="doubt reveal">
+        <div class="doubt__bg" style="background-image:url(assets/fondo_cierre.png)"></div>
+        <div class="doubt__text">
+          <h2 class="title title--md">¿Te quedó alguna duda?</h2>
+          <p class="body body--ink">Si algo de esta orientación no te quedó claro, agenda una llamada y una persona del equipo te responde.</p>
+        </div>
+        <div class="doubt__cta">
+          <span class="glow glow--sm" aria-hidden="true"></span>
+          <a class="btn btn--dark" href="#" data-pendiente="Enlace para agendar">Agendar una llamada <i class="ico ico--r"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 Antes de seguir · filtro -->
+    <section class="section">
+      <p class="label reveal">Antes de seguir</p>
+      <h2 class="title reveal">Trabajamos a largo plazo.</h2>
+      <p class="body reveal">Acompañamos tu crédito y tu negocio durante todo el proceso, no por una sola solicitud.</p>
+      <div class="fit">
+        <div class="fit__card fit__card--yes reveal">
+          <h3>Es para ti si…</h3>
+          <ul>
+            <li>Tienes un negocio o lo vas a formar.</li>
+            <li>Pagas gastos del negocio con tarjetas personales.</li>
+            <li>Quieres entender tu crédito antes de pedir nada.</li>
+            <li>Estás dispuesto a seguir un proceso.</li>
+          </ul>
+        </div>
+        <div class="fit__card fit__card--no reveal">
+          <h3>No es para ti si…</h3>
+          <ul>
+            <li>Solo buscas una táctica o un truco.</li>
+            <li>Quieres algo rápido, una aprobación para mañana.</li>
+            <li>Quieres solicitar todo ya, sin análisis.</li>
+            <li>No quieres revisar tu reporte de crédito.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="remate reveal">Si es tu caso, <span>por favor no compres.</span></p>
+    </section>
+
+    <!-- 09 ¿Y si tengo mal crédito? · VIDEO 9 -->
+    <section class="section split">
+      <div class="split__text">
+        <p class="label reveal">Mal crédito</p>
+        <h2 class="title reveal">¿Y si tengo mal crédito?</h2>
+        <p class="body reveal">Primero analizamos. Según tu perfil, el siguiente paso será reparar, optimizar o ir directo al funding. Preferimos decirte «todavía no» antes que mandarte a pedir productos que no te sirven.</p>
+      </div>
+      <div class="video-tab reveal">
+        <span class="video-tab__pill">Mal crédito</span>
+        <button class="video" data-video="VIDEO 9 · Mal crédito" data-src="videos/09-mal-credito.mp4" style="--foto: 1">
+          <img src="assets/fotos/portada-09-mal-credito-v2.webp" alt="Josué hablando de mal crédito">
+          <span class="video__play"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 10 Preguntas · VIDEOS 10a–10e -->
+    <section class="section faq" id="preguntas">
+      <h2 class="title reveal">Preguntas<br>frecuentes</h2>
+      <div class="faq__list">
+        <details class="faq__item reveal" open>
+          <summary>¿Descargar mi reporte me baja el crédito?<span class="faq__btn"></span></summary>
+          <div class="faq__answer">
+            <button class="video video--sm video--portada" data-video="VIDEO 10a · Reporte de crédito" data-src="videos/10a-reporte.mp4"><img src="assets/fotos/portada-10a-reporte-v2.webp" alt="Josué respondiendo"><span class="video__play"></span></button>
+            <p>No. Usamos Smart Credit: vemos los tres burós (TransUnion, Experian y Equifax) sin indagaciones en tu reporte. Es un rayo X de tu crédito.</p>
+          </div>
+        </details>
+        <details class="faq__item reveal">
+          <summary>Quiero crédito comercial, ¿tengo que tocar el personal?<span class="faq__btn"></span></summary>
+          <div class="faq__answer"><button class="video video--sm video--portada" data-video="VIDEO 10b · Comercial y personal" data-src="videos/10b-comercial-personal.mp4"><img src="assets/fotos/portada-10b-comercial-personal-v2.webp" alt="Josué respondiendo"><span class="video__play"></span></button></div>
+        </details>
+        <details class="faq__item reveal">
+          <summary>Mi crédito está perfecto, ¿para qué optimizar?<span class="faq__btn"></span></summary>
+          <div class="faq__answer"><button class="video video--sm video--portada" data-video="VIDEO 10c · Optimizar" data-src="videos/10c-optimizar.mp4"><img src="assets/fotos/portada-10c-optimizar-v2.webp" alt="Josué respondiendo"><span class="video__play"></span></button></div>
+        </details>
+        <details class="faq__item reveal">
+          <summary>Pago la nómina con mis tarjetas personales, ¿qué hago?<span class="faq__btn"></span></summary>
+          <div class="faq__answer"><button class="video video--sm video--portada" data-video="VIDEO 10d · Nómina" data-src="videos/10d-nomina.mp4"><img src="assets/fotos/portada-10d-nomina-v2.webp" alt="Josué respondiendo"><span class="video__play"></span></button></div>
+        </details>
+        <details class="faq__item reveal">
+          <summary>¿0 % de interés significa que no pago nada?<span class="faq__btn"></span></summary>
+          <div class="faq__answer"><button class="video video--sm" data-video="VIDEO 10e · 0 % de interés"><img src="assets/fondo_video_azul.webp" alt=""><span class="video__play"></span></button></div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11 Pie -->
+  <footer class="footer">
+    <div class="footer__row">
+      <a class="nav__logo" href="#inicio"><img src="assets/mrcreditmind-logo-horizontal-blanco.svg" alt="MrCreditMind"></a>
+      <nav class="footer__links" aria-label="Pie">
+        <a href="#quienes-somos">Quiénes somos</a>
+        <a href="#el-camino">El proceso</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#siguiente-paso">Siguiente paso</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <span>© 2026 MrCreditMind</span>
+    </div>
+    <a class="footer__legal" href="#">Privacidad</a>
+  </footer>
+
+  <!-- etiqueta que sigue al cursor sobre los videos -->
+  <div class="cursor" id="cursor" aria-hidden="true"><i class="ico ico--play"></i> Reproducir</div>
+
+  <!-- ventana del video -->
+  <dialog class="modal" id="modal">
+    <div class="modal__box">
+      <p class="modal__title" id="modalTitle"></p>
+      <div class="modal__frame"><p>Aquí va el video. Todavía no está subido.</p></div>
+      <button class="modal__close" aria-label="Cerrar">×</button>
+    </div>
+  </dialog>
+
+  <!-- pregunta en cualquier momento -->
+  <a class="cotizar-fab" href="#subir-reporte" data-cotizar>Cotizar mi servicio <i class="ico ico--r"></i></a>
+  <button class="ask-fab" id="askFab" data-pregunta aria-expanded="false" aria-controls="ask">
+    <i class="ico ico--chat"></i><span>¿Tienes una pregunta?</span>
+  </button>
+  <section class="ask" id="ask" aria-label="Haz una pregunta" hidden>
+    <button class="ask__close" aria-label="Cerrar">×</button>
+    <form class="ask__form" id="askForm">
+      <p class="ask__title">¿Qué pregunta tienes?</p>
+      <p class="ask__sub">Escríbela aquí y una persona del equipo te responde.</p>
+      <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+      <label>WhatsApp o correo<input name="contacto" autocomplete="email" required></label>
+      <label>Tu pregunta<textarea name="pregunta" rows="4" required></textarea></label>
+      <button class="btn btn--sun" type="submit">Enviar pregunta <i class="ico ico--r"></i></button>
+    </form>
+    <div class="ask__ok" hidden>
+      <span class="ask__check"></span>
+      <p class="ask__title">Gracias, la recibimos.</p>
+      <p class="ask__sub">Una persona del equipo te responde pronto.</p>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="main.js?v=23"></script>
+</body>
+</html>
